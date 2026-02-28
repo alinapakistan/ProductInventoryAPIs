@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Inventory</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Product Inventory Management</h2>
+
+<div class="controls">
+    <button onclick="loadProducts()">Load All</button>
+    <button onclick="loadAvailable()">Available Only</button>
+
+    <select id="categoryFilter">
+        <option value="">Select Category</option>
+        <option value="Electronics">Electronics</option>
+        <option value="Furniture">Furniture</option>
+    </select>
+
+    <button onclick="filterCategory()">Filter</button>
+</div>
+
+<h3>Add Product</h3>
+
+<div class="form">
+    <input type="text" id="name" placeholder="Name">
+    <input type="text" id="category" placeholder="Category">
+    <input type="number" id="price" placeholder="Price">
+    <input type="number" id="stock" placeholder="Stock">
+    <button onclick="addProduct()">Add Product</button>
+</div>
+
+<h3>Products</h3>
+
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Category</th>
+            <th>Price</th>
+            <th>Stock</th>
+            <th>Available</th>
+        </tr>
+    </thead>
+    <tbody id="productTable"></tbody>
+</table>
+
+<script src="script.js"></script>
+
+</body>
+</html>
